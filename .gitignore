@@ -1,15 +1,43 @@
+# Build directories (Out-of-source builds)
+build/
+build-*/
+
+# CMake & CTest artifacts (In-source build protection)
 CMakeLists.txt.user
 CMakeCache.txt
-CMakeFiles
-CMakeScripts
-Testing
+CMakeFiles/
+CMakeScripts/
+Testing/
 Makefile
 cmake_install.cmake
 install_manifest.txt
 compile_commands.json
 CTestTestfile.cmake
-_deps
+_deps/
 CMakeUserPresets.json
+tests/scripts
+
+# Compiled binaries & object files (In-source build protection)
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+test_vec3
+test_quat
+test_mat3
+
+# IDE & Language Server
+.vscode/
+.cache/
+.clangd/
+
+# OS & Editor temporary files
+*~
+*.swp
+.DS_Store
+
 
 # CLion
 #  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
